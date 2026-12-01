@@ -107,6 +107,7 @@ June 2026 – July 2026
 
 - LinkedIn: https://linkedin.com/in/sreemathioptimize
 - GitHub: https://github.com/Sree-mca25
+- Email: sreevelvizhi28@gmail.com
 
 ---
 
